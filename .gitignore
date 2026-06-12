@@ -1,0 +1,9 @@
+.env
+state/
+out/
+logs/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.epub

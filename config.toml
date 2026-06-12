@@ -1,0 +1,31 @@
+# Configuração do EJournal
+
+[settings]
+# Idioma dos resumos gerados pela LLM
+language = "pt-BR"
+# Modelo do Gemini usado nos resumos
+gemini_model = "gemini-2.5-flash"
+# Considera apenas matérias publicadas nas últimas N horas
+window_hours = 24
+# Máximo de matérias por feed (após filtro de janela de tempo)
+max_articles_per_feed = 10
+# Tamanho-alvo do resumo de cada matéria (em frases)
+summary_sentences = 3
+# Gerar um "Resumo do dia" no início do jornal
+daily_overview = true
+# Título base do EPUB (a data é anexada automaticamente)
+title = "Jornal"
+
+# ----------------------------------------------------------------------------
+# Feeds. Adicione/remova à vontade. `name` e `category` são opcionais.
+# ----------------------------------------------------------------------------
+
+[[feeds]]
+name = "Hacker News"
+url = "https://hnrss.org/frontpage"
+category = "Tecnologia"
+
+[[feeds]]
+name = "BBC Brasil"
+url = "https://feeds.bbci.co.uk/portuguese/rss.xml"
+category = "Notícias"
